@@ -62,9 +62,28 @@ function scrollToSection(id) {
 
 window.scrollToSection = scrollToSection;
 
+
+function loadGithub() {
+    fetch('https://api.github.com/users/Poopheadchicken/repos')
+        .then(response => response.json())
+        .then(repos => {
+            const container = document.getElementById('github-grid');
+            container.innerHTML = repos.map(repo => `
+                <div class="project-card">
+                    <div class="project-title">${repo.name}</div>
+                    <p class="project-desc">${repo.description || 'No description'}</p>
+                    <div class="project-date">Updated: ${formatDate(repo.updated_at)}</div>
+                    <a href="${repo.html_url}" target="_blank" class="project-link">View on GitHub →</a>
+                </div>
+            `).join('');
+        })
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     loadProjects();
     loadTimeline();
     loadSkills();
     setupFilters();
+    loadGithub();
 });
+

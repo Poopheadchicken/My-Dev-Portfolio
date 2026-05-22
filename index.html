@@ -27,7 +27,7 @@
     <p class="hero-sub">From local experiments to production-ready projects — tracking every line of code, one commit at a time.</p>
     <div class="hero-actions">
         <button class="btn btn-primary" onclick="scrollToSection('projects')">View Projects</button>
-        <button class="btn btn-ghost" onclick="scrollToSection('github')">Connect GitHub →</button>
+        <button class="btn btn-ghost" onclick="scrollToSection('github')">View GitHub →</button>
     </div>
     <div class="stats">
         <div class="stat">
@@ -73,21 +73,11 @@
     <div class="container">
         <div class="section-tag">03 — Open Source</div>
         <h2 class="section-title">GitHub Integration</h2>
-        <p class="section-sub">Coming soon — repositories and contribution graph.</p>
-        <div class="github-card">
-            <div class="github-icon-wrap">⬡</div>
-            <h3>GitHub Connection Ready</h3>
-            <p>Add your GitHub username and this section will automatically show:</p>
-            <ul class="gh-feature-list">
-                <li>Public repositories</li>
-                <li>Recent commit activity</li>
-                <li>Language statistics</li>
-                <li>Contribution heatmap</li>
-            </ul>
-            <div class="badge-coming">Ready for API integration</div>
-        </div>
+        <p class="section-sub">Complete repositories and contribution graph.</p>
+        <div id="github-grid" class="github-grid"></div>
     </div>
 </section>
+
 
 <section id="skills">
     <div class="container">
