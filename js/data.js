@@ -8,17 +8,17 @@ const projectsData = [
         tech: ["HTML", "CSS", "JavaScript"],
         startDate: "2025-02-20",
         lastUpdate: "2025-02-20",
-        githubRepo: null
+        githubRepo: "https://github.com/Poopheadchicken/My-Dev-Portfolio"
     },
     {
         id: 2,
         title: "GitHub Integration Module",
         description: "Connect and display GitHub repositories and activity stats",
-        status: "planning",
+        status: "completed",
         tech: ["JavaScript", "GitHub API", "REST"],
         startDate: "2025-02-21",
         lastUpdate: "2025-02-21",
-        githubRepo: null
+        githubRepo: "https://github.com/Poopheadchicken"
     },
     {
         id: 3,
@@ -40,6 +40,17 @@ const projectsData = [
         lastUpdate: "2025-03-01",
         githubRepo: "https://github.com/Poopheadchicken/user-profile-builder"
     },
+    {
+        id: 5,
+        title: "CV Checker",
+        description: "AI powered CV analysis tool built with the Gemini API",
+        status: "completed",
+        tech: ["HTML", "CSS", "JavaScript", "Gemini API"],
+        startDate: "2025-05-24",
+        lastUpdate: "2025-05-24",
+        githubRepo: "https://github.com/Poopheadchicken/cv-checker"
+    }
+
 ];
 
 // Timeline entries - Track your progress
@@ -69,6 +80,11 @@ const timelineData = [
         title: "Published User Profile Builder",
         description: "Uploaded second university Java project to GitHub"
     },
+    {
+        date: "2025-05-24",
+        title: "Published CV Checker",
+        description: "Uploaded AI powered CV analysis tool to GitHub"
+    }
 ];
 
 // Your skills - EDIT THESE
